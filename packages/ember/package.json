@@ -51,9 +51,9 @@
     "ember-resources": "^7.0.6"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.4",
-    "@babel/plugin-transform-typescript": "^8.1.4",
-    "@babel/runtime": "^8.1.4",
+    "@babel/core": "^8.1.5",
+    "@babel/plugin-transform-typescript": "^8.1.5",
+    "@babel/runtime": "^8.1.5",
     "@ember/app-tsconfig": "^2.1.0",
     "@ember/test-helpers": "^5.8.1",
     "@embroider/core": "^4.6.10",
