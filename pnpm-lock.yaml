@@ -277,8 +277,8 @@ importers:
         specifier: ~7.4.2
         version: 7.4.2(@glimmer/component@2.0.0)
       ember-strict-application-resolver:
-        specifier: ^0.1.1
-        version: 0.1.1(@babel/core@8.1.7)
+        specifier: ^0.2.0
+        version: 0.2.0(@babel/core@8.1.7)
       ember-template-imports:
         specifier: 4.4.0
         version: 4.4.0
@@ -3615,6 +3615,9 @@ packages:
 
   ember-strict-application-resolver@0.1.1:
     resolution: {integrity: sha512-/49JZ2Yk2ggicAGIoFNWcz05llhe2i+/2dpH5Pv1KlwZOBKkqMMJpTKEB4IMg+FjKBiE0r2yxuZzo9Oly9vc1A==}
+
+  ember-strict-application-resolver@0.2.0:
+    resolution: {integrity: sha512-t+eAMNdzbJDFZGGlcCyaSvfPRYSXWC1fh1qi1qWjLgYu7T7jbSCXQHZOofXCkKA/8T/mbOsZzDQ1qgQxmyFzvA==}
 
   ember-template-imports@4.3.0:
     resolution: {integrity: sha512-jZ5D6KLKU8up/AynZltmKh4lkXBPgTGSPgomprI/55XvIVqn42UNUpEz7ra/mO3QiGODDZOUesbggPe49i38sQ==}
@@ -10798,7 +10801,7 @@ snapshots:
       - '@babel/core'
       - supports-color
 
-  ember-strict-application-resolver@0.1.1(@babel/core@8.1.7):
+  ember-strict-application-resolver@0.2.0(@babel/core@8.1.7):
     dependencies:
       '@embroider/addon-shim': 1.10.2
       decorator-transforms: 2.4.0(@babel/core@8.1.7)

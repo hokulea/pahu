@@ -72,7 +72,7 @@
     "dot-prop": "^9.0.0",
     "ember-qunit": "^9.2.1",
     "ember-source": "~7.4.2",
-    "ember-strict-application-resolver": "^0.1.1",
+    "ember-strict-application-resolver": "^0.2.0",
     "ember-template-imports": "4.4.0",
     "ember-template-lint": "^7.9.3",
     "eslint": "^10.5.0",
