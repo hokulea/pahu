@@ -1,5 +1,6 @@
-import { buildMacros } from '@embroider/macros/babel';
 import { fileURLToPath } from 'node:url';
+
+import { buildMacros } from '@embroider/macros/babel';
 
 const macros = buildMacros();
 

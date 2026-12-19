@@ -561,15 +561,18 @@ export class Form<DATA extends UserData> implements FormAPI<DATA> {
   get fieldRevalidationEvent(): ValidationMode {
     const { validateOn, revalidateOn } = this.#config;
 
-    return revalidateOn === 'submit'
-      ? // no need for dynamic validation, as validation always happens on submit
-        'off'
-      : // when validation happens more frequently than revalidation, then we can ignore revalidation, because the validation handler will already cover us
-        validateOn === 'input' ||
-          (validateOn === 'change' && revalidateOn === 'focusout') ||
-          validateOn === revalidateOn
-        ? 'off'
-        : revalidateOn;
+    // no need for dynamic validation, as validation always happens on submit
+    if (revalidateOn === 'submit') {
+      return 'off';
+    }
+
+    // when validation happens more frequently than revalidation, then we can ignore revalidation, because the validation handler will already cover us
+    const coveredByValidation =
+      validateOn === 'input' ||
+      (validateOn === 'change' && revalidateOn === 'focusout') ||
+      validateOn === revalidateOn;
+
+    return coveredByValidation ? 'off' : revalidateOn;
   }
 }
 

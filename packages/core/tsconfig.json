@@ -11,10 +11,8 @@
     "declaration": true,
     "declarationMap": true,
     "declarationDir": "./dist",
-    "downlevelIteration": true,
     "sourceMap": true,
     "importHelpers": true,
-    "alwaysStrict": false,
     "noFallthroughCasesInSwitch": true,
     "noImplicitAny": true,
     "noImplicitReturns": true,
@@ -26,23 +24,12 @@
     "strictNullChecks": true,
     "strictPropertyInitialization": true,
     "skipLibCheck": true,
-    "types": [
-      "vitest-browser-html"
-    ],
+    "types": ["vitest-browser-html"],
     "paths": {
-      "#src": [
-        "./src/index.ts"
-      ],
-      "#src/*": [
-        "./src/*"
-      ],
-      "#tests/*": [
-        "./tests/*"
-      ]
+      "#src": ["./src/index.ts"],
+      "#src/*": ["./src/*"],
+      "#tests/*": ["./tests/*"]
     }
   },
-  "include": [
-    "src",
-    "tests",
-  ]
+  "include": ["src", "tests"]
 }

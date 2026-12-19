@@ -2,8 +2,6 @@ import { modifier } from 'ember-modifier';
 import { cell } from 'ember-resources';
 
 import { createForm as upstreamCreateForm } from '@hokulea/pahu';
-
-import type { AttrValue } from '@glint/template';
 import type {
   FieldAPI as UpstreamFieldAPI,
   FieldConfig,
@@ -14,6 +12,8 @@ import type {
   SignalFactory,
   UserData
 } from '@hokulea/pahu';
+
+import type { AttrValue } from '@glint/template';
 import type { FunctionBasedModifier } from 'ember-modifier';
 
 export type {
@@ -131,7 +131,7 @@ export function createForm<DATA extends UserData = UserData>(
       if (field) {
         field.updateConfig(fieldConfig);
       } else {
-        field = createField(fieldConfig) as unknown as FieldAPI<DATA, NAME, VALUE>;
+        field = createField(fieldConfig);
 
         // const
         const elements = new WeakSet<HTMLElement>();
