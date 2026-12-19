@@ -70,7 +70,7 @@
     "babel-plugin-ember-template-compilation": "^4.0.2",
     "decorator-transforms": "^2.4.0",
     "dot-prop": "^9.0.0",
-    "ember-qunit": "^9.2.1",
+    "ember-qunit": "^9.3.0",
     "ember-source": "~7.4.2",
     "ember-strict-application-resolver": "^0.2.0",
     "ember-template-imports": "4.4.0",
