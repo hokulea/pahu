@@ -1,10 +1,10 @@
-import EmberRouter from '@ember/routing/router';
 import { setApplication } from '@ember/test-helpers';
-import * as QUnit from 'qunit';
-import { setup } from 'qunit-dom';
 import { setupEmberOnerrorValidation, start as qunitStart } from 'ember-qunit';
+import * as QUnit from 'qunit';
 
+import EmberRouter from '@ember/routing/router';
 import Application from 'ember-strict-application-resolver';
+import { setup } from 'qunit-dom';
 
 class Router extends EmberRouter {
   location = 'none';
@@ -25,7 +25,6 @@ export function start(): void {
     })
   );
 
-  // eslint-disable-next-line import-x/namespace
   setup(QUnit.assert);
   setupEmberOnerrorValidation();
   qunitStart();

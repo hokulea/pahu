@@ -8,7 +8,7 @@ import { getProperty } from 'dot-prop';
 
 import { createForm } from '#src';
 
-export function pick<V = unknown>(path: string, action?: (value: V) => void) {
+function pick<V = unknown>(path: string, action?: (value: V) => void) {
   return function (event: object): V | void {
     // eslint-disable-next-line @typescript-eslint/no-confusing-void-expression
     const value = getProperty(event, path) as V;
@@ -32,6 +32,7 @@ module('Reactivity', (hooks) => {
             {{#let (f.createField name="givenName") as |fd|}}
               <input
                 type="text"
+                aria-label="Given Name"
                 {{fd.registerElement}}
                 name={{fd.name}}
                 {{on "change" (pick "target.value" fd.setValue)}}
@@ -60,6 +61,7 @@ module('Reactivity', (hooks) => {
             {{#let (f.createField name="givenName") as |fd|}}
               <input
                 type="text"
+                aria-label="Given Name"
                 {{fd.registerElement}}
                 name={{fd.name}}
                 {{on "change" (pick "target.value" fd.setValue)}}
@@ -96,6 +98,7 @@ module('Reactivity', (hooks) => {
             {{#let (f.createField name="givenName") as |fd|}}
               <input
                 type="text"
+                aria-label="Given Name"
                 {{fd.registerElement}}
                 name={{fd.name}}
                 {{on "change" (pick "target.value" fd.setValue)}}
@@ -124,6 +127,7 @@ module('Reactivity', (hooks) => {
             {{#let (f.createField name="givenName") as |fd|}}
               <input
                 type="text"
+                aria-label="Given Name"
                 {{fd.registerElement}}
                 name={{fd.name}}
                 {{on "change" (pick "target.value" fd.setValue)}}
@@ -142,7 +146,6 @@ module('Reactivity', (hooks) => {
 
     await click('button');
 
-    // eslint-disable-next-line unicorn/prefer-dom-node-dataset
     assert.dom('input[type="text"]').hasAttribute('data-validated');
   });
 

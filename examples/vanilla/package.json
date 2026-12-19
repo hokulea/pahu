@@ -1,24 +1,28 @@
 {
-  "private": true,
   "name": "@pahu-examples/vanilla",
+  "private": true,
   "author": "Thomas Gossmann",
   "type": "module",
   "scripts": {
     "dev": "vite dev",
+    "fmt": "oxfmt .",
     "lint": "pnpm run '/^lint:(?!.*(fix)).*$/'",
     "lint:fix": "pnpm run '/^lint:[^:]*:fix/'",
-    "lint:js": "eslint . --cache",
-    "lint:js:fix": "eslint . --fix",
+    "lint:fmt": "oxfmt --check .",
+    "lint:js": "oxlint .",
+    "lint:js:fix": "oxlint . --fix",
     "lint:types": "tsc --noEmit"
   },
   "dependencies": {
     "@hokulea/pahu": "workspace:*"
   },
   "devDependencies": {
-    "@gossi/config-eslint": "^1.3.0",
-    "@gossi/config-prettier": "^1.1.0",
-    "eslint": "^9.30.1",
-    "prettier": "^3.5.3",
+    "@gossi/config-oxfmt": "^0.0.1",
+    "@gossi/config-oxlint": "^0.1.0",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "7.1.2000",
     "typescript": "5.9.2",
     "valibot": "^1.1.0",
     "vite": "^7.1.3"

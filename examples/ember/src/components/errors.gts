@@ -13,7 +13,7 @@ const Errors: TOC<ErrorsSignature> = <template>
     <div>
       {{#each @errors as |e|}}
         {{#if e.message}}
-          <p style="color: darkred">{{e.message}}</p>
+          <p class="errors-message">{{e.message}}</p>
         {{/if}}
       {{/each}}
     </div>

@@ -6,3 +6,7 @@ form {
   display: grid;
   gap: 1rem;
 }
+
+.errors-message {
+  color: darkred;
+}
