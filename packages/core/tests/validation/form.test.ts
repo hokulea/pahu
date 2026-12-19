@@ -142,7 +142,9 @@ test('schema form validation: success', async () => {
   const form = createForm({
     validate: v.required(
       v.object({
+        // oxlint-disable-next-line unicorn/max-nested-calls
         email: v.pipe(v.string(), v.email()),
+        // oxlint-disable-next-line unicorn/max-nested-calls
         age: v.pipe(v.number())
       }),
       ['email', 'age']
@@ -168,7 +170,9 @@ describe('schema form validation: fail', () => {
   const form = createForm({
     validate: v.required(
       v.object({
+        // oxlint-disable-next-line unicorn/max-nested-calls
         email: v.pipe(v.string(), v.email()),
+        // oxlint-disable-next-line unicorn/max-nested-calls
         age: v.pipe(v.number())
       }),
       ['email', 'age']
