@@ -1,5 +1,21 @@
 # Changelog
 
+## Release (2026-12-26)
+
+* @hokulea/pahu 0.2.1 (patch)
+* @hokulea/ember-pahu 0.0.4 (patch)
+
+#### :house: Internal
+* `@hokulea/ember-pahu`
+  * [#337](https://github.com/hokulea/pahu/pull/337) update glint packages ([@gossi](https://github.com/gossi))
+* `@hokulea/pahu`, `@hokulea/ember-pahu`
+  * [#335](https://github.com/hokulea/pahu/pull/335) switch to oxc ([@gossi](https://github.com/gossi))
+* Other
+  * [#76](https://github.com/hokulea/pahu/pull/76) Remove unused tokens ([@gossi](https://github.com/gossi))
+
+#### Committers: 1
+- Thomas Gossmann ([@gossi](https://github.com/gossi))
+
 ## Release (2025-12-11)
 
 * @hokulea/pahu 0.2.0 (minor)
