@@ -53,7 +53,7 @@
     "dot-prop": "^9.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.7",
+    "@babel/core": "^8.1.9",
     "@gossi/config-oxfmt": "^0.0.1",
     "@gossi/config-oxlint": "^0.1.0",
     "@testing-library/dom": "10.4.2",
