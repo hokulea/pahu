@@ -304,7 +304,7 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.5.1)
       eslint-plugin-ember:
-        specifier: ^13.11.12
+        specifier: ^13.11.13
         version: 13.11.13(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3)
       eslint-plugin-qunit:
         specifier: ^8.2.6
@@ -319,7 +319,7 @@ importers:
         specifier: 7.1.2000
         version: 7.1.2000
       prettier:
-        specifier: ^3.10.2
+        specifier: ^3.10.3
         version: 3.10.3
       qunit:
         specifier: ^3.0.0
@@ -8301,8 +8301,8 @@ snapshots:
       ember-estree: 0.9.0
       silent-error: 1.1.1
       typescript: 5.9.3
-      volar-service-html: 0.0.71(@volar/language-service@2.4.34(typescript@6.0.3))
-      volar-service-typescript: 0.0.71(@volar/language-service@2.4.34(typescript@6.0.3))
+      volar-service-html: 0.0.71(@volar/language-service@2.4.34(typescript@5.9.3))
+      volar-service-typescript: 0.0.71(@volar/language-service@2.4.34(typescript@5.9.3))
       vscode-languageserver-protocol: 3.17.5
       vscode-languageserver-textdocument: 1.0.12
       vscode-uri: 3.1.0
@@ -8326,8 +8326,8 @@ snapshots:
       ember-estree: 0.9.0
       silent-error: 1.1.1
       typescript: 5.9.3
-      volar-service-html: 0.0.71(@volar/language-service@2.4.34(typescript@6.0.3))
-      volar-service-typescript: 0.0.71(@volar/language-service@2.4.34(typescript@6.0.3))
+      volar-service-html: 0.0.71(@volar/language-service@2.4.34(typescript@5.9.3))
+      volar-service-typescript: 0.0.71(@volar/language-service@2.4.34(typescript@5.9.3))
       vscode-languageserver-protocol: 3.17.5
       vscode-languageserver-textdocument: 1.0.12
       vscode-uri: 3.1.0
@@ -13297,6 +13297,14 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
+  volar-service-html@0.0.71(@volar/language-service@2.4.34(typescript@5.9.3)):
+    dependencies:
+      vscode-html-languageservice: 5.5.1
+      vscode-languageserver-textdocument: 1.0.12
+      vscode-uri: 3.1.0
+    optionalDependencies:
+      '@volar/language-service': 2.4.34(typescript@5.9.3)
+
   volar-service-html@0.0.71(@volar/language-service@2.4.34(typescript@6.0.3)):
     dependencies:
       vscode-html-languageservice: 5.5.1
@@ -13304,6 +13312,17 @@ snapshots:
       vscode-uri: 3.1.0
     optionalDependencies:
       '@volar/language-service': 2.4.34(typescript@6.0.3)
+
+  volar-service-typescript@0.0.71(@volar/language-service@2.4.34(typescript@5.9.3)):
+    dependencies:
+      path-browserify: 1.0.1
+      semver: 7.8.5
+      typescript-auto-import-cache: 0.3.6
+      vscode-languageserver-textdocument: 1.0.12
+      vscode-nls: 5.2.0
+      vscode-uri: 3.1.0
+    optionalDependencies:
+      '@volar/language-service': 2.4.34(typescript@5.9.3)
 
   volar-service-typescript@0.0.71(@volar/language-service@2.4.34(typescript@6.0.3)):
     dependencies:
