@@ -155,8 +155,8 @@ importers:
         specifier: ^1.0.0
         version: 1.1.0
       dot-prop:
-        specifier: ^9.0.0
-        version: 9.0.0
+        specifier: ^10.0.0
+        version: 10.2.0
     devDependencies:
       '@babel/core':
         specifier: ^8.1.9
@@ -286,8 +286,8 @@ importers:
         specifier: ^2.4.0
         version: 2.4.0(@babel/core@8.1.9)
       dot-prop:
-        specifier: ^9.0.0
-        version: 9.0.0
+        specifier: ^10.2.0
+        version: 10.2.0
       ember-qunit:
         specifier: ^9.3.0
         version: 9.3.0(@ember/test-helpers@5.8.1(@babel/core@8.1.9)(@glint/template@1.11.2))(qunit@3.0.0)
@@ -3635,6 +3635,10 @@ packages:
   dot-case@3.0.4:
     resolution: {integrity: sha512-Kv5nKlh6yRrdrGvxeJ2e5y2eRUpkUosIW4A2AS38zwSz27zu7ufDwQPi5Jhs3XAlGNetl3bmnGhQsMtkKJnj3w==}
 
+  dot-prop@10.2.0:
+    resolution: {integrity: sha512-BTJ9aZYL3vCfZlZOBLy9v8TUqWGQ0pzFnygKwFZt5udj6viBoFIBviKPUoZLDCPn1FoXffv6McQFDenrm5Krfw==}
+    engines: {node: '>=20'}
+
   dot-prop@9.0.0:
     resolution: {integrity: sha512-1gxPBJpI/pcjQhKgIU91II6Wkay+dLcN3M6rf2uwP8hRur3HtQXjVrdAK3sjC0piaEuxzMwjXChcETiJl47lAQ==}
     engines: {node: '>=18'}
@@ -5888,6 +5892,10 @@ packages:
   type-fest@4.41.0:
     resolution: {integrity: sha512-TeTSQ6H5YHvpqVwBRcnLDCBnDOHWYu7IvGbHT6N8AOymcr9PJGjc1GTtiWZTYg0NCgYwvnYWEkVChQAr9bjfwA==}
     engines: {node: '>=16'}
+
+  type-fest@5.10.0:
+    resolution: {integrity: sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==}
+    engines: {node: '>=20'}
 
   type-fest@6.0.3:
     resolution: {integrity: sha512-MOJXegkac3h+sWdVb6VY/ACclsa71z3BprNpedGV8ljIzYCo+LRWgyIkWhidKNoiNJOb6kUds1pNCyzQ2p6hJQ==}
@@ -8301,8 +8309,8 @@ snapshots:
       ember-estree: 0.9.0
       silent-error: 1.1.1
       typescript: 5.9.3
-      volar-service-html: 0.0.71(@volar/language-service@2.4.34(typescript@5.9.3))
-      volar-service-typescript: 0.0.71(@volar/language-service@2.4.34(typescript@5.9.3))
+      volar-service-html: 0.0.71(@volar/language-service@2.4.34(typescript@6.0.3))
+      volar-service-typescript: 0.0.71(@volar/language-service@2.4.34(typescript@6.0.3))
       vscode-languageserver-protocol: 3.17.5
       vscode-languageserver-textdocument: 1.0.12
       vscode-uri: 3.1.0
@@ -8326,8 +8334,8 @@ snapshots:
       ember-estree: 0.9.0
       silent-error: 1.1.1
       typescript: 5.9.3
-      volar-service-html: 0.0.71(@volar/language-service@2.4.34(typescript@5.9.3))
-      volar-service-typescript: 0.0.71(@volar/language-service@2.4.34(typescript@5.9.3))
+      volar-service-html: 0.0.71(@volar/language-service@2.4.34(typescript@6.0.3))
+      volar-service-typescript: 0.0.71(@volar/language-service@2.4.34(typescript@6.0.3))
       vscode-languageserver-protocol: 3.17.5
       vscode-languageserver-textdocument: 1.0.12
       vscode-uri: 3.1.0
@@ -10370,6 +10378,10 @@ snapshots:
     dependencies:
       no-case: 3.0.4
       tslib: 2.8.1
+
+  dot-prop@10.2.0:
+    dependencies:
+      type-fest: 5.10.0
 
   dot-prop@9.0.0:
     dependencies:
@@ -13097,6 +13109,10 @@ snapshots:
 
   type-fest@4.41.0: {}
 
+  type-fest@5.10.0:
+    dependencies:
+      tagged-tag: 1.0.0
+
   type-fest@6.0.3:
     dependencies:
       tagged-tag: 1.0.0
@@ -13297,14 +13313,6 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  volar-service-html@0.0.71(@volar/language-service@2.4.34(typescript@5.9.3)):
-    dependencies:
-      vscode-html-languageservice: 5.5.1
-      vscode-languageserver-textdocument: 1.0.12
-      vscode-uri: 3.1.0
-    optionalDependencies:
-      '@volar/language-service': 2.4.34(typescript@5.9.3)
-
   volar-service-html@0.0.71(@volar/language-service@2.4.34(typescript@6.0.3)):
     dependencies:
       vscode-html-languageservice: 5.5.1
@@ -13312,17 +13320,6 @@ snapshots:
       vscode-uri: 3.1.0
     optionalDependencies:
       '@volar/language-service': 2.4.34(typescript@6.0.3)
-
-  volar-service-typescript@0.0.71(@volar/language-service@2.4.34(typescript@5.9.3)):
-    dependencies:
-      path-browserify: 1.0.1
-      semver: 7.8.5
-      typescript-auto-import-cache: 0.3.6
-      vscode-languageserver-textdocument: 1.0.12
-      vscode-nls: 5.2.0
-      vscode-uri: 3.1.0
-    optionalDependencies:
-      '@volar/language-service': 2.4.34(typescript@5.9.3)
 
   volar-service-typescript@0.0.71(@volar/language-service@2.4.34(typescript@6.0.3)):
     dependencies:
