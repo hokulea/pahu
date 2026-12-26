@@ -207,7 +207,7 @@ importers:
         specifier: ^1.6.0
         version: 1.6.0(typescript@5.9.3)
       vite:
-        specifier: ^8.4.2
+        specifier: ^8.4.4
         version: 8.4.4(@types/node@26.6.12)(esbuild@0.27.1)(jiti@2.5.1)(terser@5.43.1)(yaml@2.9.0)
       vitest:
         specifier: 4.1.12
@@ -340,7 +340,7 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
       vite:
-        specifier: ^8.4.2
+        specifier: ^8.4.4
         version: 8.4.4(@types/node@26.6.12)(esbuild@0.27.1)(jiti@2.5.1)(terser@5.43.1)(yaml@2.9.0)
 
 packages:
