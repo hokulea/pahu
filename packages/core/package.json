@@ -55,7 +55,7 @@
   "devDependencies": {
     "@babel/core": "^8.1.9",
     "@gossi/config-oxfmt": "^0.0.1",
-    "@gossi/config-oxlint": "^0.1.0",
+    "@gossi/config-oxlint": "^0.2.0",
     "@testing-library/dom": "10.4.2",
     "@vitest/browser-playwright": "^4.1.12",
     "@vitest/coverage-istanbul": "^4.1.12",

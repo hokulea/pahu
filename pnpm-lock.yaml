@@ -56,7 +56,7 @@ importers:
         version: 1.11.2
       '@gossi/config-eslint':
         specifier: ^1.5.0
-        version: 1.5.0(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@7.29.7))(@types/eslint@8.56.12)(@typescript-eslint/utils@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-ember@13.11.13(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0(jiti@2.5.1)))(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(prettier@3.10.3)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)
+        version: 1.5.0(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@7.29.7))(@types/eslint@8.56.12)(@typescript-eslint/utils@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-ember@13.12.0(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0(jiti@2.5.1)))(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(prettier@3.10.3)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)
       '@gossi/config-oxfmt':
         specifier: ^0.0.1
         version: 0.0.1(oxfmt@0.83.0)
@@ -92,7 +92,7 @@ importers:
         version: 10.17.0(jiti@2.5.1)
       eslint-plugin-ember:
         specifier: ^13.3.2
-        version: 13.11.13(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3)
+        version: 13.12.0(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3)
       oxfmt:
         specifier: ^0.83.0
         version: 0.83.0
@@ -165,8 +165,8 @@ importers:
         specifier: ^0.0.1
         version: 0.0.1(oxfmt@0.84.0)
       '@gossi/config-oxlint':
-        specifier: ^0.1.0
-        version: 0.1.0(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))
+        specifier: ^0.2.0
+        version: 0.2.0(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))
       '@testing-library/dom':
         specifier: 10.4.2
         version: 10.4.2
@@ -260,13 +260,13 @@ importers:
         version: 1.11.2
       '@gossi/config-eslint':
         specifier: ^1.5.0
-        version: 1.5.0(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@8.1.9))(@types/eslint@8.56.12)(@typescript-eslint/utils@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-ember@13.11.13(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0(jiti@2.5.1)))(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(prettier@3.10.3)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)
+        version: 1.5.0(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@8.1.9))(@types/eslint@8.56.12)(@typescript-eslint/utils@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-ember@13.12.0(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0(jiti@2.5.1)))(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(prettier@3.10.3)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)
       '@gossi/config-oxfmt':
         specifier: ^0.0.1
         version: 0.0.1(oxfmt@0.84.0)
       '@gossi/config-oxlint':
-        specifier: ^0.1.0
-        version: 0.1.0(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))
+        specifier: ^0.2.0
+        version: 0.2.0(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))
       '@gossi/config-prettier':
         specifier: ^1.2.3
         version: 1.2.3(prettier@3.10.3)
@@ -304,8 +304,8 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.5.1)
       eslint-plugin-ember:
-        specifier: ^13.11.13
-        version: 13.11.13(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3)
+        specifier: ^13.12.0
+        version: 13.12.0(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3)
       eslint-plugin-qunit:
         specifier: ^8.2.6
         version: 8.2.6(eslint@10.17.0(jiti@2.5.1))
@@ -1402,6 +1402,12 @@ packages:
 
   '@gossi/config-oxlint@0.1.0':
     resolution: {integrity: sha512-+yKsnvr3BDDFyqZt7+G7Pirnuuve4xr8RfPMEhUSFLwLnoOao7GqgArSL334aPPRjzB2y0ue9iyO3yHyZ9QHNA==}
+    engines: {node: '>=24'}
+    peerDependencies:
+      oxlint: ^1.89.0
+
+  '@gossi/config-oxlint@0.2.0':
+    resolution: {integrity: sha512-CLOUGh/IzAuw/pKio2uiZGS6I+bQPSB1JvFzsJJE6bLQ1HBLmmQB/koldLTlcPDLjb1zOlNfnq0x/5Ie//JF4A==}
     engines: {node: '>=24'}
     peerDependencies:
       oxlint: ^1.89.0
@@ -3895,8 +3901,8 @@ packages:
       '@babel/eslint-parser':
         optional: true
 
-  eslint-plugin-ember@13.11.13:
-    resolution: {integrity: sha512-JuRyWTo8arW+Q8JQusSsG3C0BSNfJeAzYNycaQVcYW3yvA/oxZgZsqhz+3EBc88UgEoD/wmzsM3aGmnWOo47/A==}
+  eslint-plugin-ember@13.12.0:
+    resolution: {integrity: sha512-XVS/v8flmf7BP0bXYjzUcm+W4son924wm+4+YhkVMH5V93aDhxOxWzU6gGToqIeWwoIfjDz+diWzCdCE8BIFZg==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -8392,7 +8398,7 @@ snapshots:
 
   '@glint/template@1.11.2': {}
 
-  '@gossi/config-eslint@1.5.0(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@7.29.7))(@types/eslint@8.56.12)(@typescript-eslint/utils@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-ember@13.11.13(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0(jiti@2.5.1)))(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(prettier@3.10.3)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)':
+  '@gossi/config-eslint@1.5.0(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@7.29.7))(@types/eslint@8.56.12)(@typescript-eslint/utils@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-ember@13.12.0(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0(jiti@2.5.1)))(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(prettier@3.10.3)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0(jiti@2.5.1))
       '@stylistic/eslint-plugin': 6.1.0(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))
@@ -8411,7 +8417,7 @@ snapshots:
     optionalDependencies:
       '@babel/eslint-parser': 7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1))
       '@babel/plugin-proposal-decorators': 7.28.0(@babel/core@7.29.7)
-      eslint-plugin-ember: 13.11.13(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3)
+      eslint-plugin-ember: 13.12.0(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3)
       eslint-plugin-qunit: 8.2.6(eslint@10.17.0(jiti@2.5.1))
     transitivePeerDependencies:
       - '@types/eslint'
@@ -8424,7 +8430,7 @@ snapshots:
       - ts-declaration-location
       - typescript
 
-  '@gossi/config-eslint@1.5.0(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@8.1.9))(@types/eslint@8.56.12)(@typescript-eslint/utils@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-ember@13.11.13(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0(jiti@2.5.1)))(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(prettier@3.10.3)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)':
+  '@gossi/config-eslint@1.5.0(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@8.1.9))(@types/eslint@8.56.12)(@typescript-eslint/utils@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-ember@13.12.0(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0(jiti@2.5.1)))(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(prettier@3.10.3)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0(jiti@2.5.1))
       '@stylistic/eslint-plugin': 6.1.0(eslint@10.17.0(jiti@2.5.1))(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))
@@ -8443,7 +8449,7 @@ snapshots:
     optionalDependencies:
       '@babel/eslint-parser': 7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1))
       '@babel/plugin-proposal-decorators': 7.28.0(@babel/core@8.1.9)
-      eslint-plugin-ember: 13.11.13(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3)
+      eslint-plugin-ember: 13.12.0(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3)
       eslint-plugin-qunit: 8.2.6(eslint@10.17.0(jiti@2.5.1))
     transitivePeerDependencies:
       - '@types/eslint'
@@ -8465,6 +8471,10 @@ snapshots:
       oxfmt: 0.84.0
 
   '@gossi/config-oxlint@0.1.0(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))':
+    dependencies:
+      oxlint: 1.100.0(oxlint-tsgolint@7.1.2000)
+
+  '@gossi/config-oxlint@0.2.0(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))':
     dependencies:
       oxlint: 1.100.0(oxlint-tsgolint@7.1.2000)
 
@@ -10859,7 +10869,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-ember@13.11.13(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3):
+  eslint-plugin-ember@13.12.0(@babel/eslint-parser@7.29.7(@babel/core@7.29.7)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
@@ -10885,7 +10895,7 @@ snapshots:
       - '@babel/eslint-parser'
       - typescript
 
-  eslint-plugin-ember@13.11.13(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3):
+  eslint-plugin-ember@13.12.0(@babel/eslint-parser@7.29.7(@babel/core@8.1.9)(eslint@10.17.0(jiti@2.5.1)))(@typescript-eslint/parser@8.58.1(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3))(eslint@10.17.0(jiti@2.5.1))(typescript@5.9.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
